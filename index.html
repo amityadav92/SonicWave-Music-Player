@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SonicWave - Music Streaming</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="icon" href="assets/images/song1.jpg" type="image/jpeg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-wave-square"></i>
+                <h2>SonicWave</h2>
+            </div>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link active" id="homeLink">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Home</span>
+                </a>
+
+                <a href="#" class="nav-link" id="searchLink">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </a>
+
+                <a href="#" class="nav-link" id="yourLibraryLink">
+                    <i class="fa-solid fa-book"></i>
+                    <span>Your Library</span>
+                </a>
+
+            </nav>
+
+            <h4 class="library-heading">Your Collection</h4>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link" id="likedSongsLink">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Liked Songs</span>
+                </a>
+
+                <a href="#" class="nav-link" id="recentlyPlayedLink">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Recently Played</span>
+                </a>
+
+                <a href="#" class="nav-link" id="myPlaylistsLink">
+                    <i class="fa-solid fa-list"></i>
+                    <span>My Playlists</span>
+                </a>
+
+            </nav>
+
+            <div class="nav-link" id="settingsLink">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="top-header">
+
+                <div class="header-title">
+                    <h1>Discover Music</h1>
+                </div>
+
+                <div class="header-actions">
+                    <button type="button" aria-label="Music">
+                        <i class="fa-solid fa-music"></i>
+                    </button>
+                </div>
+
+            </header>
+
+
+            <!-- HOME WELCOME -->
+            <section class="welcome-section" id="welcomeSection">
+
+                <h1>Feel the Music 🎧</h1>
+
+                <p>
+                    Discover your favorite songs, explore new artists
+                    and enjoy your music journey with SonicWave.
+                </p>
+
+            </section>
+
+
+            <!-- SEARCH SECTION -->
+            <section class="music-section" id="searchResultsSection" style="display: none;">
+
+                <div class="section-header">
+                    <h2>Search Music</h2>
+                </div>
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search songs or artists..."
+                        autocomplete="off"
+                    >
+
+                    <button type="button" id="clearSearch" aria-label="Clear search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                </div>
+
+                <p class="search-result-info" id="searchResultCount">
+                    Search for your favorite music
+                </p>
+
+                <div class="music-grid" id="searchResults"></div>
+
+            </section>
+
+
+            <!-- TRENDING SONGS -->
+            <section class="music-section" id="trendingSection">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Trending Songs</h2>
+                        <p>Popular songs you may like</p>
+                    </div>
+                </div>
+
+                <div class="music-grid" id="trendingSongs">
+
+                    <div class="song-card" data-song-index="0">
+
+                        <img src="assets/images/song1.jpg" alt="Midnight Dreams">
+
+                        <h3>Midnight Dreams</h3>
+                        <p>Arijit Singh</p>
+
+                    </div>
+
+                    <div class="song-card" data-song-index="1">
+
+                        <img src="assets/images/song2.jpg" alt="Summer Vibes">
+
+                        <h3>Summer Vibes</h3>
+                        <p>Atif Aslam</p>
+
+                    </div>
+
+                    <div class="song-card" data-song-index="2">
+
+                        <img src="assets/images/song3.jpg" alt="Lost In Love">
+
+                        <h3>Lost In Love</h3>
+                        <p>Armaan Malik</p>
+
+                    </div>
+
+                    <div class="song-card" data-song-index="3">
+
+                        <img src="assets/images/song4.jpg" alt="Ocean Eyes">
+
+                        <h3>Ocean Eyes</h3>
+                        <p>Billie Eilish</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- POPULAR ARTISTS -->
+            <section class="music-section" id="popularArtistsSection">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Popular Artists</h2>
+                        <p>Listen to your favorite artists</p>
+                    </div>
+                </div>
+
+                <div class="artist-grid">
+
+                    <div class="artist-card">
+                        <img src="assets/images/artist1.png" alt="Arijit Singh">
+                        <h3>Arijit Singh</h3>
+                        <p>Artist</p>
+                    </div>
+
+                    <div class="artist-card">
+                        <img src="assets/images/artist2.png" alt="Atif Aslam">
+                        <h3>Atif Aslam</h3>
+                        <p>Artist</p>
+                    </div>
+
+                    <div class="artist-card">
+                        <img src="assets/images/artist3.png" alt="Armaan Malik">
+                        <h3>Armaan Malik</h3>
+                        <p>Artist</p>
+                    </div>
+
+                    <div class="artist-card">
+                        <img src="assets/images/artist4.png" alt="Billie Eilish">
+                        <h3>Billie Eilish</h3>
+                        <p>Artist</p>
+                    </div>
+
+                    <div class="artist-card">
+                        <img src="assets/images/artist5.png" alt="Shreya Ghoshal">
+                        <h3>Shreya Ghoshal</h3>
+                        <p>Artist</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ALL SONGS -->
+            <section class="music-section" id="allSongsSection">
+
+                <div class="section-header">
+                    <div>
+                        <h2>All Songs</h2>
+                        <p>Explore your music collection</p>
+                    </div>
+                </div>
+
+                <div class="playlist-table-wrapper">
+
+                    <table class="playlist-table">
+
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Title</th>
+                                <th>Artist</th>
+                                <th>Play</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="playlistList"></tbody>
+
+                    </table>
+
+                </div>
+
+                <p id="playlistCount"></p>
+
+            </section>
+
+
+            <!-- LIKED SONGS -->
+            <section class="music-section" id="likedSongsSection" style="display: none;">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>
+                            <i class="fa-solid fa-heart"></i>
+                            Liked Songs
+                        </h2>
+
+                        <p id="likedSongsCount">0 songs</p>
+                    </div>
+
+                    <div class="library-actions">
+                        <button type="button" class="action-btn danger-btn" id="clearLikedSongs">
+                            <i class="fa-solid fa-trash"></i>
+                            Clear All
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="music-grid" id="likedSongsContainer"></div>
+
+            </section>
+
+
+            <!-- RECENTLY PLAYED -->
+            <section class="music-section" id="recentlyPlayedSection" style="display: none;">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            Recently Played
+                        </h2>
+
+                        <p id="recentlyPlayedCount">0 songs</p>
+                    </div>
+
+                    <div class="library-actions">
+                        <button type="button" class="action-btn danger-btn" id="clearRecentlyPlayed">
+                            <i class="fa-solid fa-trash"></i>
+                            Clear History
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="music-grid" id="recentlyPlayedSongs"></div>
+
+            </section>
+
+
+            <!-- MY PLAYLISTS -->
+            <section class="music-section" id="myPlaylistsSection" style="display: none;">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>
+                            <i class="fa-solid fa-list"></i>
+                            My Playlists
+                        </h2>
+
+                        <p id="myPlaylistCount">0 playlists</p>
+                    </div>
+
+                    <button type="button" class="action-btn danger-btn" id="deleteAllPlaylists">
+                        <i class="fa-solid fa-trash"></i>
+                        Delete All
+                    </button>
+
+                </div>
+
+
+                <!-- CREATE PLAYLIST -->
+                <div class="playlist-create-box">
+
+                    <input
+                        type="text"
+                        id="playlistNameInput"
+                        placeholder="Enter playlist name..."
+                        maxlength="40"
+                    >
+
+                    <button type="button" class="primary-btn" id="createPlaylistBtn">
+                        <i class="fa-solid fa-plus"></i>
+                        Create Playlist
+                    </button>
+
+                </div>
+
+
+                <!-- PLAYLIST CONTAINER -->
+                <div class="my-playlists-grid" id="myPlaylistsContainer"></div>
+
+
+                <!-- PLAYLIST DETAILS -->
+                <div class="playlist-details" id="playlistDetails" style="display: none;">
+
+                    <div class="section-header">
+
+                        <div>
+                            <h3 id="selectedPlaylistName">Playlist</h3>
+                            <p id="selectedPlaylistCount">0 songs</p>
+                        </div>
+
+                    </div>
+
+                    <div class="available-songs-container" id="availableSongsContainer"></div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SETTINGS -->
+            <section class="music-section" id="settingsSection" style="display: none;">
+
+                <div class="section-header">
+                    <div>
+                        <h2>
+                            <i class="fa-solid fa-gear"></i>
+                            Settings
+                        </h2>
+
+                        <p>Customize your music experience</p>
+                    </div>
+                </div>
+
+
+                <div class="settings-container">
+
+                    <!-- THEME -->
+                    <div class="settings-item">
+
+                        <div class="settings-info">
+                            <h3>Dark / Light Theme</h3>
+                            <p>Change the appearance of SonicWave.</p>
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" id="themeToggle">
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <!-- AUDIO QUALITY -->
+                    <div class="settings-item">
+
+                        <div class="settings-info">
+                            <h3>Audio Quality Preference</h3>
+                            <p>Choose your preferred playback quality setting.</p>
+                        </div>
+
+                        <select id="audioQuality">
+                            <option value="low">Low</option>
+                            <option value="normal" selected>Normal</option>
+                            <option value="high">High</option>
+                        </select>
+
+                    </div>
+
+
+                    <!-- AUTOPLAY -->
+                    <div class="settings-item">
+
+                        <div class="settings-info">
+                            <h3>Autoplay</h3>
+                            <p>Automatically play the next song.</p>
+                        </div>
+
+                        <label class="switch">
+                            <input type="checkbox" id="autoplayToggle">
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <!-- RESET SETTINGS -->
+                    <div class="settings-item">
+
+                        <div class="settings-info">
+                            <h3>Reset Settings</h3>
+                            <p>Restore default theme, audio preference and autoplay.</p>
+                        </div>
+
+                        <button type="button" class="action-btn danger-btn" id="resetSettings">
+                            <i class="fa-solid fa-rotate-left"></i>
+                            Reset
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- MUSIC PLAYER -->
+    <footer class="music-player">
+
+        <!-- CURRENT SONG -->
+        <div class="current-song">
+
+            <img src="assets/images/song1.jpg" id="currentSongImage" alt="Current Song">
+
+            <div class="current-song-info">
+
+                <h4 id="currentSongName">Midnight Dreams</h4>
+
+                <p id="currentArtistName">Arijit Singh</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PLAYER CONTROLS -->
+        <div class="player-controls">
+
+            <div class="control-buttons">
+
+                <button type="button" id="shuffleBtn" aria-label="Shuffle">
+                    <i class="fa-solid fa-shuffle"></i>
+                </button>
+
+                <button type="button" id="prevBtn" aria-label="Previous song">
+                    <i class="fa-solid fa-backward-step"></i>
+                </button>
+
+                <button type="button" id="playBtn" class="play-btn" aria-label="Play">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button type="button" id="nextBtn" aria-label="Next song">
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+
+                <button type="button" id="repeatBtn" aria-label="Repeat">
+                    <i class="fa-solid fa-repeat"></i>
+                </button>
+
+            </div>
+
+
+            <!-- PROGRESS BAR -->
+            <div class="progress-container">
+
+                <span id="currentTime">0:00</span>
+
+                <input
+                    type="range"
+                    id="progressBar"
+                    min="0"
+                    max="100"
+                    value="0"
+                >
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- VOLUME -->
+        <div class="volume-container">
+
+            <i class="fa-solid fa-volume-high"></i>
+
+            <input
+                type="range"
+                id="volumeControl"
+                min="0"
+                max="100"
+                value="70"
+                aria-label="Volume"
+            >
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/player.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

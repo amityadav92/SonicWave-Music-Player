@@ -1,0 +1,855 @@
+/* Tablet and Small Laptop */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+        flex: 0 0 220px;
+    }
+
+    .main-content {
+        flex: 1 1 0%;
+        min-width: 0;
+        padding: 22px;
+        padding-bottom: 130px;
+    }
+
+    .music-grid,
+    #trendingSection .music-grid,
+    .artist-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    #allSongsSection .music-grid,
+    #likedSongsContainer,
+    #recentlyPlayedSongs,
+    #myPlaylistsContainer,
+    #availableSongsContainer,
+    #searchResults {
+        grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+    }
+
+    .music-player {
+        gap: 12px;
+    }
+
+    .current-song {
+        width: 27%;
+        min-width: 0;
+    }
+
+    .player-controls {
+        width: 48%;
+        min-width: 0;
+    }
+
+    .volume-container {
+        width: 20%;
+        min-width: 0;
+    }
+}
+
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .app-container {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .sidebar {
+        width: 70px;
+        min-width: 70px;
+        flex: 0 0 70px;
+        padding: 18px 6px;
+    }
+
+    .logo {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .logo h2,
+    .library-heading,
+    .nav-link span {
+        display: none;
+    }
+
+    .logo i {
+        font-size: 25px;
+    }
+
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .nav-link {
+        width: 100%;
+        justify-content: center;
+        padding: 12px 6px;
+    }
+
+    .nav-link i {
+        width: auto;
+        font-size: 19px;
+    }
+
+    .main-content {
+        flex: 1 1 0%;
+        width: 0;
+        min-width: 0;
+        padding: 18px;
+        padding-bottom: 150px;
+    }
+
+    .top-header {
+        gap: 12px;
+        min-width: 0;
+    }
+
+    .header-title {
+        min-width: 0;
+    }
+
+    .header-title h1 {
+        font-size: 23px;
+    }
+
+    .music-grid,
+    #trendingSection .music-grid,
+    .artist-grid,
+    #allSongsSection .music-grid,
+    #likedSongsContainer,
+    #recentlyPlayedSongs,
+    #myPlaylistsContainer,
+    #availableSongsContainer,
+    #searchResults {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .song-card,
+    #allSongsSection .song-card,
+    #likedSongsContainer .song-card,
+    #recentlyPlayedSongs .song-card,
+    #myPlaylistsContainer .song-card,
+    #availableSongsContainer .song-card,
+    #searchResults .song-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .song-card img,
+    #allSongsSection .song-card img {
+        width: 100%;
+        max-width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .artist-card {
+        min-width: 0;
+    }
+
+    .artist-card img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .welcome-section {
+        max-width: 100%;
+        padding: 28px;
+        overflow: hidden;
+    }
+
+    .welcome-section h1 {
+        font-size: 28px;
+    }
+
+    #playlistDetails {
+        padding: 18px;
+        min-width: 0;
+    }
+
+    .my-playlists-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .music-player {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .current-song {
+        width: 30%;
+        min-width: 0;
+    }
+
+    .current-song img {
+        width: 45px;
+        height: 45px;
+        flex-shrink: 0;
+    }
+
+    .player-controls {
+        width: 45%;
+        min-width: 0;
+    }
+
+    .control-buttons {
+        gap: 12px;
+    }
+
+    .volume-container {
+        width: 20%;
+        min-width: 0;
+    }
+
+    .volume-container input {
+        width: 55px;
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .app-container {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .sidebar {
+        width: 58px;
+        min-width: 58px;
+        flex: 0 0 58px;
+        padding: 15px 5px;
+    }
+
+    .logo {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .logo i {
+        font-size: 25px;
+    }
+
+    .navigation {
+        gap: 10px;
+    }
+
+    .nav-link {
+        width: 100%;
+        padding: 11px 5px;
+        justify-content: center;
+    }
+
+    .nav-link i {
+        font-size: 17px;
+    }
+
+    .main-content {
+        flex: 1 1 0%;
+        width: 0;
+        min-width: 0;
+        max-width: 100%;
+        padding: 14px;
+        padding-bottom: 165px;
+    }
+
+    /* Header */
+
+    .top-header {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 8px;
+        margin-bottom: 22px;
+    }
+
+    .header-title {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .header-title h1 {
+        font-size: 19px;
+        overflow-wrap: anywhere;
+    }
+
+    .header-actions {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .header-actions button {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+
+    /* Welcome Banner */
+
+    .welcome-section {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 25px 17px;
+        margin-bottom: 30px;
+        border-radius: 18px;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .welcome-section h1 {
+        max-width: 100%;
+        font-size: 23px;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+
+    .welcome-section p {
+        max-width: 100%;
+        font-size: 12px;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    /* Section Headers */
+
+    .section-header {
+        display: flex;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 10px;
+        margin-bottom: 17px;
+    }
+
+    .section-header > div {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .section-header h2 {
+        font-size: 19px;
+    }
+
+    .section-header p {
+        font-size: 11px;
+    }
+
+    /* Music Grid */
+
+    .music-grid,
+    #trendingSection .music-grid,
+    #allSongsSection .music-grid,
+    .artist-grid,
+    #likedSongsContainer,
+    #recentlyPlayedSongs,
+    #myPlaylistsContainer,
+    #availableSongsContainer,
+    #searchResults {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        justify-content: stretch;
+        align-items: stretch;
+        gap: 12px;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .music-section {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .song-card,
+    #trendingSection .song-card,
+    #allSongsSection .song-card,
+    #likedSongsContainer .song-card,
+    #recentlyPlayedSongs .song-card,
+    #myPlaylistsContainer .song-card,
+    #availableSongsContainer .song-card,
+    #searchResults .song-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 9px;
+        border-radius: 13px;
+        box-sizing: border-box;
+    }
+
+    .song-card img,
+    #trendingSection .song-card img,
+    #allSongsSection .song-card img,
+    #likedSongsContainer .song-card img,
+    #recentlyPlayedSongs .song-card img,
+    #availableSongsContainer .song-card img,
+    #searchResults .song-card img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+
+    .song-card h3 {
+        max-width: 100%;
+        font-size: 12px;
+        margin-bottom: 5px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .song-card p {
+        max-width: 100%;
+        font-size: 10px;
+        line-height: 1.4;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    /* Artists */
+
+    .artist-card {
+        min-width: 0;
+        max-width: 100%;
+        padding: 15px 7px;
+        border-radius: 14px;
+        box-sizing: border-box;
+    }
+
+    .artist-card img {
+        width: 78px;
+        height: 78px;
+        max-width: 100%;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    .artist-card h3 {
+        font-size: 12px;
+    }
+
+    .artist-card p {
+        font-size: 10px;
+    }
+
+    /* Library */
+
+    #myPlaylistsContainer .playlist-cover {
+        width: 100%;
+        max-width: 100%;
+        height: 125px;
+    }
+
+    #myPlaylistsContainer .playlist-cover i {
+        font-size: 32px;
+    }
+
+    #myPlaylistsContainer .delete-playlist-btn {
+        top: 10px;
+        right: 10px;
+        width: 28px;
+        height: 28px;
+    }
+
+    #playlistDetails {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 14px;
+        margin-top: 22px;
+    }
+
+    #selectedPlaylistName {
+        font-size: 17px;
+    }
+
+    .playlist-create-box {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .playlist-create-box input,
+    .playlist-create-box button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .library-actions {
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .library-actions button {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .my-playlists-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        min-width: 0;
+    }
+
+    /* Search */
+
+    .search-box {
+        display: flex;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 11px;
+        gap: 9px;
+        box-sizing: border-box;
+    }
+
+    .search-box input {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        font-size: 12px;
+    }
+
+    #searchResults .search-play-btn {
+        opacity: 1;
+        transform: none;
+    }
+
+    /* Settings */
+
+    .settings-item {
+        max-width: 100%;
+        min-width: 0;
+        padding: 13px;
+        gap: 9px;
+    }
+
+    .settings-info {
+        min-width: 0;
+    }
+
+    .settings-info h3 {
+        font-size: 13px;
+    }
+
+    .settings-info p {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Music Player */
+
+    .music-player {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        min-height: 125px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 9px 12px;
+        gap: 7px;
+        box-sizing: border-box;
+    }
+
+    .current-song {
+        width: 58%;
+        min-width: 0;
+        gap: 9px;
+    }
+
+    .current-song img {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+    }
+
+    .current-song-info {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .current-song-info h4,
+    .current-song-info p {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .current-song-info h4 {
+        font-size: 11px;
+    }
+
+    .current-song-info p {
+        font-size: 10px;
+    }
+
+    .player-controls {
+        order: 3;
+        width: 100%;
+        min-width: 0;
+        gap: 6px;
+    }
+
+    .control-buttons {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .control-buttons button {
+        font-size: 14px;
+    }
+
+    .control-buttons .play-btn {
+        width: 34px;
+        height: 34px;
+        flex-shrink: 0;
+    }
+
+    .progress-container {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 7px;
+    }
+
+    .progress-container span {
+        min-width: 27px;
+        font-size: 9px;
+    }
+
+    .progress-container input {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+    }
+
+    .volume-container {
+        width: 35%;
+        min-width: 0;
+        justify-content: flex-end;
+        gap: 7px;
+    }
+
+    .volume-container input {
+        width: 50px;
+        max-width: 100%;
+    }
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .sidebar {
+        width: 52px;
+        min-width: 52px;
+        flex: 0 0 52px;
+        padding: 12px 4px;
+    }
+
+    .main-content {
+        padding: 10px;
+        padding-bottom: 165px;
+    }
+
+    .nav-link {
+        padding: 10px 4px;
+    }
+
+    .nav-link i {
+        font-size: 16px;
+    }
+
+    .header-title h1 {
+        font-size: 17px;
+    }
+
+    .welcome-section {
+        padding: 20px 12px;
+    }
+
+    .welcome-section h1 {
+        font-size: 20px;
+    }
+
+    .section-header h2 {
+        font-size: 17px;
+    }
+
+    .music-grid,
+    #trendingSection .music-grid,
+    #allSongsSection .music-grid,
+    .artist-grid,
+    #likedSongsContainer,
+    #recentlyPlayedSongs,
+    #myPlaylistsContainer,
+    #availableSongsContainer,
+    #searchResults {
+        gap: 9px;
+    }
+
+    .song-card,
+    #trendingSection .song-card,
+    #allSongsSection .song-card {
+        padding: 7px;
+    }
+
+    .artist-card img {
+        width: 68px;
+        height: 68px;
+    }
+
+    .control-buttons {
+        gap: 15px;
+    }
+}
+
+
+/* Extra Small Mobile */
+
+@media (max-width: 320px) {
+
+    .main-content {
+        padding: 8px;
+        padding-bottom: 165px;
+    }
+
+    .music-grid,
+    #trendingSection .music-grid,
+    #allSongsSection .music-grid,
+    .artist-grid,
+    #likedSongsContainer,
+    #recentlyPlayedSongs,
+    #myPlaylistsContainer,
+    #availableSongsContainer,
+    #searchResults {
+        gap: 7px;
+    }
+
+    .song-card,
+    #trendingSection .song-card,
+    #allSongsSection .song-card {
+        padding: 6px;
+    }
+
+    .song-card h3 {
+        font-size: 11px;
+    }
+
+    .song-card p {
+        font-size: 9px;
+    }
+
+    .control-buttons {
+        gap: 12px;
+    }
+}
+
+
+/* Touch Devices */
+
+@media (hover: none) {
+
+    .search-play-btn {
+        opacity: 1;
+        transform: none;
+    }
+
+    .song-card:hover,
+    .artist-card:hover,
+    .settings-item:hover {
+        transform: none;
+    }
+}
+
+
+/* Global Layout Stability */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.main-content {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.music-section,
+.section-header,
+.music-grid,
+.artist-grid {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.song-card,
+.artist-card {
+    min-width: 0;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+.music-player {
+    max-width: 100%;
+    box-sizing: border-box;
+}
